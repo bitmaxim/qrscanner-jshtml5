@@ -31,4 +31,4 @@ components:
   name: button_1
   layout_properties: {slot: default, grid_position: 'EQGDFO,YWKZEE'}
 is_package: true
-custom_component: false
+custom_component: true
