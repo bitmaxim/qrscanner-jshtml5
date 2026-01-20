@@ -1,15 +1,15 @@
-dependencies: []
-services:
-- source: /runtime/services/tables.yml
-  client_config: {}
-  server_config: {}
-startup: {type: form, module: _Professional}
-package_name: QrScanner_JsHtml5
 allow_embedding: false
-name: Clone of QrScanner_JsHtml5
-runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
-metadata: {}
-startup_form: null
-native_deps: {head_html: ''}
 db_schema: {}
+dependencies: []
+metadata: {}
+name: Clone of QrScanner_JsHtml5
+native_deps: {head_html: ''}
+package_name: QrScanner_JsHtml5
 renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-full, version: 2}
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+startup: {module: _Professional, type: form}
+startup_form: null

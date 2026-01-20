@@ -1,34 +1,27 @@
-is_package: true
-container:
-  type: HtmlTemplate
-  properties: {tooltip: '', background: '', foreground: '', border: '', visible: true,
-    role: null, html: '@theme:standard-page.html'}
 components:
-- type: ColumnPanel
-  properties: {col_widths: '{}'}
-  name: content_panel
-  layout_properties: {slot: default}
-  components:
-  - type: Label
-    properties: {}
+- components:
+  - layout_properties: {grid_position: 'WKVNMZ,CUHDMI'}
     name: SimpleScannerResult
-    layout_properties: {grid_position: 'WKVNMZ,CUHDMI'}
-  - type: Button
-    properties: {role: null, align: full, tooltip: '', border: '', enabled: true,
-      foreground: '', visible: true, text: Simple scanner, font_size: null, font: '',
-      spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false, icon: ''}
-    name: button_1
+    properties: {}
+    type: Label
+  - event_bindings: {click: button_1_click}
     layout_properties: {grid_position: 'SEDOAM,VLHTOY', row_background: ''}
-    event_bindings: {click: button_1_click}
-- type: Label
-  properties: {}
+    name: button_1
+    properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Simple scanner, tooltip: '', underline: false, visible: true}
+    type: Button
+  layout_properties: {slot: default}
+  name: content_panel
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+- layout_properties: {slot: default}
   name: ProfessionalScannerResult
-  layout_properties: {slot: default}
-- type: Button
-  properties: {role: null, align: full, tooltip: '', border: '', enabled: true, foreground: '',
-    visible: true, text: Professional Scanner, font_size: null, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: '#ededed',
-    bold: false, underline: false, icon: ''}
+  properties: {}
+  type: Label
+- layout_properties: {slot: default}
   name: button_2
-  layout_properties: {slot: default}
+  properties: {align: full, background: '#ededed', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Professional Scanner, tooltip: '', underline: false, visible: true}
+  type: Button
+container:
+  properties: {background: '', border: '', foreground: '', html: '@theme:standard-page.html', role: null, tooltip: '', visible: true}
+  type: HtmlTemplate
+is_package: true
